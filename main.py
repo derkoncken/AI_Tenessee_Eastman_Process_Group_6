@@ -17,6 +17,8 @@ from functions.models import build_model
 from functions.training import train
 from functions.evaluation import evaluate, benchmark, plot_cm
 
+# python 3.12.4
+
 
 TRAIN_DIR = Path("./datasets_training")
 TEST_DIR  = Path("./datasets_testing")
